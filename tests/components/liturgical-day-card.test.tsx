@@ -51,7 +51,8 @@ describe("LiturgicalDayCard", () => {
   it("hides the link when offline", () => {
     setOnline(false);
     render(<LiturgicalDayCard />);
-    expect(screen.queryByRole("link")).not.toBeInTheDocument();
+    expect(screen.queryByRole("link", { name: /usccb/ })).not.toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /Holy days of obligation/ })).toHaveAttribute("href", "/holy-days");
     expect(screen.getByText(/needs a connection/)).toBeInTheDocument();
   });
 
