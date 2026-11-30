@@ -12,12 +12,16 @@ function subscribe(listener: () => void) {
 }
 
 /**
- * Today's liturgical day in the visitor's local time zone, or `null` during server render and
- * hydration. Never render a real day on the server: the home page HTML is cached by the service
- * worker and would show yesterday's day.
+ * Today as a local `YYYY-MM-DD`, or `null` during server render and hydration. Never render a real
+ * date on the server: cached HTML would still show it on a later day.
  */
+export function useTodayIso(): string | null {
+  return useSyncExternalStore(subscribe, () => toIsoDate(new Date()), () => null);
+}
+
+/** Today's liturgical day in the visitor's local time zone, or `null` during server render and hydration. */
 export function useLiturgicalDay(): LiturgicalDay | null {
   // A string keeps the snapshot stable between renders; the day object is derived from it.
-  const iso = useSyncExternalStore(subscribe, () => toIsoDate(new Date()), () => null);
+  const iso = useTodayIso();
   return useMemo(() => (iso === null ? null : liturgicalDay(parseIsoDate(iso))), [iso]);
 }
