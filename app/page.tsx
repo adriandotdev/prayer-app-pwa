@@ -3,6 +3,7 @@ import { cache } from "react";
 
 import { LandingPage } from "@/components/landing/landing-page";
 import { MoreWaysToPray } from "@/components/home/more-ways-to-pray";
+import { MassReminder } from "@/components/holy-days/mass-reminder";
 import { LibraryLinks } from "@/components/home/library-links";
 import { LiturgicalDayCard } from "@/components/home/liturgical-day-card";
 import { TodayDecades } from "@/components/home/today-decades";
@@ -40,6 +41,7 @@ export default async function HomePage() {
           <TodayHero />
         </div>
         <div className="flex flex-col gap-4 lg:gap-8" style={{ ["--i" as string]: 1 }}>
+          <MassReminder />
           <LiturgicalDayCard />
           <TodayDecades />
           <LibraryLinks signedIn={signedIn} />
