@@ -42,8 +42,13 @@ type AppButtonProps =
   | (Common & Pending & ComponentProps<"button"> & { href?: undefined })
   | (Common & Omit<ComponentProps<typeof Link>, "href"> & { href: string });
 
+/** The button look for an element AppButton cannot render, such as a plain `<a>` to a file. */
+export function appButtonClasses({ variant = "primary", size = "md", className }: Common & { className?: string } = {}) {
+  return cn(BASE, VARIANTS[variant], SIZES[size], className);
+}
+
 export function AppButton({ variant = "primary", size = "md", className, ...props }: AppButtonProps) {
-  const classes = cn(BASE, VARIANTS[variant], SIZES[size], className);
+  const classes = appButtonClasses({ variant, size, className });
   if ("href" in props && props.href !== undefined) {
     return <Link {...props} className={classes} />;
   }

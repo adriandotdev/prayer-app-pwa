@@ -31,7 +31,8 @@ A personal prayer notebook: the user's own prayers, collections, favorites and i
 - Rosary data is static and typed in `data/rosary/`, never stored in the database, and must keep working offline.
 - Library: prayers (read-only seeded starter prayers plus user-owned), collections, favorites, substring search, intentions, Rosary history.
 - Liturgical season theming exists (`lib/theme/liturgical-season.ts`, `app/seasons.css`) and an Appearance screen with prayer text scaling.
-- Out of scope for now: push/reminders, social, liturgical calendar beyond season color, readings, audio, i18n, other chaplets (architecture ready). `ROADMAP.md` lists them as candidates.
+- Mass-day reminders for Sundays and the Philippine holy days of obligation: shown in the app and exportable to the phone calendar.
+- Out of scope for now: push notifications, social, liturgical calendar beyond season color, readings, audio, i18n, other chaplets (architecture ready). `ROADMAP.md` lists them as candidates.
 - Stack: Next.js 16 (App Router), React 19, TypeScript, Tailwind v4, Supabase. Use `AppButton`, not the shadcn Button.
 - Open: Apple sign-in, a native wrapper (Capacitor), and the source and approval of licensed texts are undecided.
 

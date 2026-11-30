@@ -3,6 +3,7 @@
 import { ExternalLink } from "lucide-react";
 
 import { AppButton } from "@/components/app-button";
+import { HolyDaysButton } from "@/components/home/holy-days-button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { parseIsoDate } from "@/lib/liturgy/dates";
 import { usccbReadingsUrl } from "@/lib/liturgy/readings-link";
@@ -46,9 +47,10 @@ export function LiturgicalDayCard() {
         <span aria-hidden className="size-4 rounded-full ring-1 ring-foreground/30" style={{ backgroundColor: color.swatch }} />
         {color.name}
       </p>
-      <div className="mt-6">
+      <div className="mt-6 flex max-w-md flex-col gap-3">
+        <HolyDaysButton today={day.date} />
         {online ? (
-          <AppButton href={usccbReadingsUrl(day.date)} variant="outline" target="_blank" rel="noopener noreferrer">
+          <AppButton href={usccbReadingsUrl(day.date)} variant="outline" size="lg" className="w-full text-base" target="_blank" rel="noopener noreferrer">
             Today’s readings on usccb.org
             <ExternalLink aria-hidden />
             <span className="sr-only">(opens in a new tab)</span>

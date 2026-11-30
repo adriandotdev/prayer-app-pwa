@@ -18,6 +18,8 @@ Feature backlog for Ora after Phase 6 (polish). Items are numbered so they can b
 
 12. **Liturgical day card.** Home-page "today" card from a computed universal Roman calendar (`lib/liturgy/`): season, week, celebration, color, and a link out to the day's readings on usccb.org. Universal calendar only, obligatory celebrations only: no regional calendars (for example the Philippines), no optional memorials, no lectionary text (copyrighted).
 
+16. **Mass-day reminders (Araw ng Pangilin).** `/holy-days` and a reminder card on Home and the Rosary start screen for Sundays and the Philippine holy days of obligation (January 1, December 8, December 25), with an iCalendar file and Google Calendar links. Philippines rules only; no push.
+
 ## Remaining, in scope
 
 Nothing.
