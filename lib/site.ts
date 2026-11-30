@@ -51,4 +51,4 @@ export const SITE_SAME_AS = (process.env.NEXT_PUBLIC_SITE_SAME_AS ?? "")
 export const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL?.trim() || "";
 
 /** Public, signed-out pages that belong in the sitemap. */
-export const PUBLIC_PATHS = ["/", "/rosary", "/angelus", "/divine-mercy", "/seven-sorrows", "/stations-of-the-cross", "/learn/how-to-pray-the-rosary", "/learn/rosary-mysteries-by-day", "/learn/rosary-prayers", "/learn/how-to-pray-the-divine-mercy-chaplet", "/learn/how-to-pray-the-angelus", "/learn/how-to-pray-the-stations-of-the-cross", "/privacy", "/terms", "/credits"] as const;
+export const PUBLIC_PATHS = ["/", "/rosary", "/angelus", "/divine-mercy", "/seven-sorrows", "/stations-of-the-cross", "/holy-days", "/learn/how-to-pray-the-rosary", "/learn/rosary-mysteries-by-day", "/learn/rosary-prayers", "/learn/how-to-pray-the-divine-mercy-chaplet", "/learn/how-to-pray-the-angelus", "/learn/how-to-pray-the-stations-of-the-cross", "/privacy", "/terms", "/credits"] as const;

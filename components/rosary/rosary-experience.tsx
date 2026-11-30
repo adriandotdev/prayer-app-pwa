@@ -8,6 +8,7 @@ import { OtherPracticeProgress, otherPracticeProgress } from "@/components/pract
 import { PracticeSwitch } from "@/components/practice/practice-switch";
 import { IntentionPicker } from "@/components/rosary/intention-picker";
 import { MysteryArt } from "@/components/rosary/mystery-art";
+import { MassReminder } from "@/components/holy-days/mass-reminder";
 import { PageHeader } from "@/components/layout/page-header";
 import { SequencePlayer } from "@/components/sequence/sequence-player";
 import { MYSTERY_SETS, MYSTERY_SET_ORDER, type MysterySetId } from "@/data/rosary/mysteries";
@@ -124,6 +125,7 @@ export function RosaryExperience({ guide }: { guide?: ReactNode }) {
       <div className="-mt-4 md:-mt-6">
         <PracticeSwitch current="rosary" />
       </div>
+      <MassReminder compact />
       {otherProgress && <OtherPracticeProgress other={otherProgress} />}
       {resumeSet && saved && (
         <section className="ora-enter rounded-3xl bg-card p-6">

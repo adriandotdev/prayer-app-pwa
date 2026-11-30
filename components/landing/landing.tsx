@@ -269,6 +269,9 @@ export function Landing() {
               <Link href="/learn/how-to-pray-the-stations-of-the-cross">How to pray the Stations</Link>
             </li>
             <li>
+              <Link href="/holy-days">Holy days of obligation</Link>
+            </li>
+            <li>
               <Link href="/learn/rosary-mysteries-by-day">Mysteries by day</Link>
             </li>
             <li>
