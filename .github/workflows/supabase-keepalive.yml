@@ -1,11 +1,14 @@
-name: Supabase keep-alive
+name: Supabase keep-alive (production)
 
 # Free-tier Supabase projects pause after ~7 days without activity.
-# A cheap read every few days counts as activity and keeps the project awake.
+# A cheap daily read counts as activity and keeps the production project (ora-prod) awake;
+# running daily leaves room for several failed runs before the pause window closes.
+# The repository secrets below must point at production. Scheduled workflows run from the
+# default branch, and GitHub disables them in public repos after 60 days without repo activity.
 
 on:
   schedule:
-    - cron: "0 6 */3 * *"
+    - cron: "17 6 * * *"
   workflow_dispatch:
 
 jobs:
@@ -17,7 +20,8 @@ jobs:
           SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
           SUPABASE_KEY: ${{ secrets.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY }}
         run: |
-          curl --fail --silent --show-error --retry 3 --retry-delay 10 \
+          curl --fail --silent --show-error --max-time 30 \
+            --retry 5 --retry-delay 60 --retry-all-errors \
             "$SUPABASE_URL/rest/v1/prayers?select=id&user_id=is.null&limit=1" \
             -H "apikey: $SUPABASE_KEY" \
             -H "Authorization: Bearer $SUPABASE_KEY"
