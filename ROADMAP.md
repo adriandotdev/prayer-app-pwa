@@ -20,6 +20,8 @@ Feature backlog for Ora after Phase 6 (polish). Items are numbered so they can b
 
 16. **Mass-day reminders (Araw ng Pangilin).** `/holy-days` and a reminder card on Home and the Rosary start screen for Sundays and the Philippine holy days of obligation (January 1, December 8, December 25), with an iCalendar file and Google Calendar links. Philippines rules only; no push.
 
+17. **Simbang Gabi tracker.** `/simbang-gabi` and a December Home card: mark the nine Masses, keep a device-only intention, open each day's readings. No account or database; no reminders or history across years.
+
 ## Remaining, in scope
 
 Nothing.
