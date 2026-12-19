@@ -25,7 +25,7 @@ export default function PrivacyPage() {
             <strong>Your content:</strong> prayers you write, collections, favorites, prayer intentions and your Rosary history.
           </li>
           <li>
-            <strong>On your device:</strong> settings, progress and drafts are kept in your browser&apos;s storage so Ora works offline.
+            <strong>On your device:</strong> settings, progress and drafts are kept in your browser&apos;s storage so Ora works offline. Your Simbang Gabi marks and intention stay there and are never sent to us.
           </li>
           <li>
             <strong>Usage:</strong> aggregate page-view statistics through Vercel Analytics, which does not use cookies or identify you.

@@ -272,6 +272,9 @@ export function Landing() {
               <Link href="/holy-days">Holy days of obligation</Link>
             </li>
             <li>
+              <Link href="/simbang-gabi">Simbang Gabi</Link>
+            </li>
+            <li>
               <Link href="/learn/rosary-mysteries-by-day">Mysteries by day</Link>
             </li>
             <li>
